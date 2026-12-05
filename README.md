@@ -7,14 +7,15 @@ fazem sentido e publicação no PyPI. A contribuição não está em recriar fer
 existem, e sim em reduzir a fricção de um problema concreto e mostrar, com testes comparáveis,
 em que condições a solução é útil. Uma interface simples deve ocultar complexidade, não erros.
 
-> **Status:** em execução. O Alfa foi publicado no PyPI ([`ode-alfa` 0.1.0](https://pypi.org/project/ode-alfa/),
-> 05/12/2026); os outros nove pacotes são especificações.
+> **Status:** em execução. O Alfa está no PyPI ([`ode-alfa` 0.3.0](https://pypi.org/project/ode-alfa/),
+> 05/12/2026: validação, lote CSV/Parquet, scanner de código e auditoria de migração); os outros
+> nove pacotes são especificações.
 
 ## Os pacotes
 
 | # | Pacote | O que resolve | Distribuição | Ciclo da v0.1 | Status |
 |---|---|---|---|---|---|
-| 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.1.0 no PyPI** (05/12/2026) |
+| 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.3.0 no PyPI** (05/12/2026) |
 | 02 | **ParquetGuard** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | `ode-parquetguard` | 04/01/2027 → 17/01/2027 | especificado |
 | 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | `ode-delta` | 18/01/2027 → 31/01/2027 | especificado |
 | 04 | **Nexus** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | `ode-nexus` | 01/02/2027 → 14/02/2027 | especificado |
