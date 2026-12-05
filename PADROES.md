@@ -38,7 +38,8 @@ ferramenta existente no mesmo ambiente; não atribuir vantagem sem evidência.
 2. `__version__` e `CHANGELOG.md` atualizados.
 3. Release no GitHub com tag `v<versão>`.
 4. O workflow **Publicar** confere versão × tag, gera wheel e sdist, publica no **TestPyPI** e
-   espera a aprovação do mantenedor no ambiente `pypi` para publicar no **PyPI**.
+   espera a aprovação do mantenedor no ambiente `pypi` para publicar no **PyPI**. O ambiente
+   exige revisor, aceita só tags `v*` e não permite que administradores pulem a regra.
 5. Autenticação por **Trusted Publishing (OIDC)**: nenhum token fica guardado no repositório.
 
 Uma versão publicada no PyPI não pode ser substituída. Erros se corrigem com uma versão nova
