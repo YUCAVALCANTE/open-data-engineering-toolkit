@@ -16,17 +16,20 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 | # | Pacote | O que resolve | Distribuição | Ciclo da v0.1 | Status |
 |---|---|---|---|---|---|
 | 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.3.0 no PyPI** (05/12/2026) |
-| 02 | **ParquetGuard** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | `ode-parquetguard` | 04/01/2027 → 17/01/2027 | especificado |
-| 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | `ode-delta` | 18/01/2027 → 31/01/2027 | especificado |
-| 04 | **Nexus** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | `ode-nexus` | 01/02/2027 → 14/02/2027 | especificado |
-| 05 | **Taxon** · Semantic Economic Activity Classification Toolkit | Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia | `ode-taxon` | 15/02/2027 → 28/02/2027 | especificado |
-| 06 | **Aegis** · Data Quality & Pipeline Testing Toolkit | Contratos de qualidade versionados que bloqueiam uma publicação inconsistente | `ode-aegis` | 01/03/2027 → 14/03/2027 | especificado |
-| 07 | **Chronos** · Time Series Leakage & Validation Toolkit | Audita vazamento temporal e gera validação walk-forward sem informação do futuro | `ode-chronos` | 15/03/2027 → 28/03/2027 | especificado |
-| 08 | **Atlas** · Brazilian Open Data Connector SDK | Interface Python uniforme para dados públicos brasileiros, com cache e proveniência | `ode-atlas` | 29/03/2027 → 11/04/2027 | especificado |
-| 09 | **Mnemosyne** · Context Engineering & Memory Evaluation Toolkit | Mede quando recuperação e memória preservam a qualidade de LLMs com contexto longo | `ode-mnemosyne` | 12/04/2027 → 25/04/2027 | especificado |
-| 10 | **VectorScope** · Vector Search Benchmark & Geometry Analyzer | Benchmark de índices vetoriais: recall, latência e memória em coleções reais | `ode-vectorscope` | 26/04/2027 → 09/05/2027 | especificado |
+| 02 | **ParquetGuard** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | `ode-parquetguard` | 04/01/2027 → 10/01/2027 | especificado |
+| 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | `ode-delta` | 11/01/2027 → 17/01/2027 | especificado |
+| 04 | **Nexus** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | `ode-nexus` | 18/01/2027 → 31/01/2027 | especificado |
+| 05 | **Taxon** · Semantic Economic Activity Classification Toolkit | Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia | `ode-taxon` | 01/02/2027 → 14/02/2027 | especificado |
+| 06 | **Aegis** · Data Quality & Pipeline Testing Toolkit | Contratos de qualidade versionados que bloqueiam uma publicação inconsistente | `ode-aegis` | 15/02/2027 → 21/02/2027 | especificado |
+| 07 | **Chronos** · Time Series Leakage & Validation Toolkit | Audita vazamento temporal e gera validação walk-forward sem informação do futuro | `ode-chronos` | 22/02/2027 → 28/02/2027 | especificado |
+| 08 | **Atlas** · Brazilian Open Data Connector SDK | Interface Python uniforme para dados públicos brasileiros, com cache e proveniência | `ode-atlas` | 01/03/2027 → 07/03/2027 | especificado |
+| 09 | **Mnemosyne** · Context Engineering & Memory Evaluation Toolkit | Mede quando recuperação e memória preservam a qualidade de LLMs com contexto longo | `ode-mnemosyne` | 08/03/2027 → 21/03/2027 | especificado |
+| 10 | **VectorScope** · Vector Search Benchmark & Geometry Analyzer | Benchmark de índices vetoriais: recall, latência e memória em coleções reais | `ode-vectorscope` | 22/03/2027 → 04/04/2027 | especificado |
 
-Cada pacote tem um ciclo de **14 dias** até a v0.1 (MVP), com pausa de 21/12/2026 a 03/01/2027.
+Cada pacote tem um ciclo de **1 semana** (ParquetGuard, Delta, Aegis, Chronos, Atlas) ou **2 semanas**
+(Nexus, Taxon, Mnemosyne, VectorScope, que dependem de ML, benchmark ou dados externos) até a v0.1,
+com pausa de 21/12/2026 a 03/01/2027. O Alfa saiu antes do prazo: v0.3.0 no PyPI em 05/12/2026.
+Calendário revisado em 06/12/2026; a coleção termina em 04/04/2027.
 As datas são metas, não compromissos: se um gate falha, a publicação é adiada ou o escopo é
 reduzido, nunca a qualidade. Detalhes em [ROADMAP.md](ROADMAP.md).
 
@@ -63,6 +66,8 @@ dados de todos eles.
 - [ROADMAP.md](ROADMAP.md): calendário, MVP de cada ciclo e gates.
 - [PADROES.md](PADROES.md): definição de pronto, critérios de aceite, métricas e publicação.
 - [research/proposta](research/proposta): documento fundador (v0.2, 05/12/2026).
+- [research/infraestrutura](research/infraestrutura): guia de publicação, execução, armazenamento e
+  custos para os 25 projetos (pesquisa, Toolkit e Technology for Human Autonomy), v0.1.
 
 Licença: Apache-2.0 nos pacotes. Autor: [Yury Cavalcante](https://yucavalcante.com).
 
