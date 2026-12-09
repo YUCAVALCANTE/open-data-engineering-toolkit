@@ -8,8 +8,9 @@ existem, e sim em reduzir a fricção de um problema concreto e mostrar, com tes
 em que condições a solução é útil. Uma interface simples deve ocultar complexidade, não erros.
 
 > **Status:** em execução. O Alfa está no PyPI ([`ode-alfa` 0.3.0](https://pypi.org/project/ode-alfa/),
-> 05/12/2026: validação, lote CSV/Parquet, scanner de código e auditoria de migração); os outros
-> nove pacotes são especificações.
+> 05/12/2026: validação, lote CSV/Parquet, scanner de código e auditoria de migração).
+> Delta tem uma [implementação alpha em revisão](https://github.com/YUCAVALCANTE/deltadiff/pull/1);
+> os demais oito pacotes são especificações.
 
 ## Os pacotes
 
@@ -17,7 +18,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 |---|---|---|---|---|---|
 | 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.3.0 no PyPI** (05/12/2026) |
 | 02 | **ParquetGuard** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | `parquetguard` | 04/01/2027 → 10/01/2027 | especificado |
-| 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | `deltadiff` | 11/01/2027 → 17/01/2027 | especificado |
+| 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | [deltadiff](https://github.com/YUCAVALCANTE/deltadiff) | 11/01/2027 → 17/01/2027 | alpha em revisão; não publicado |
 | 04 | **Nexus** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | `nexus-cnpj` | 18/01/2027 → 31/01/2027 | especificado |
 | 05 | **Taxon** · Semantic Economic Activity Classification Toolkit | Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia | `taxon-cnae` | 01/02/2027 → 14/02/2027 | especificado |
 | 06 | **Aegis** · Data Quality & Pipeline Testing Toolkit | Contratos de qualidade versionados que bloqueiam uma publicação inconsistente | `aegis-quality` | 15/02/2027 → 21/02/2027 | especificado |
