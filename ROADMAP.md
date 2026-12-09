@@ -51,6 +51,11 @@ Compara duas versões de uma base por chave: inseridos, removidos e alterados.
 
 **MVP do ciclo:** Comparar dois Parquets ou CSVs, exigir chave única, classificar inseridos/removidos/alterados e exportar Parquet/JSON.
 
+**Andamento (09/12/2026):** [repositório independente](https://github.com/YUCAVALCANTE/deltadiff)
+criado a partir do ode-template; [alpha 0.1.0a1 em revisão](https://github.com/YUCAVALCANTE/deltadiff/pull/1),
+com API/CLI, testes, exemplo real rastreável, benchmark e build. Publicação em índices
+pendente de configuração e aprovação; a issue permanece aberta até o gate de liberação.
+
 ### 04 · Nexus — Brazilian Business Entity Resolution Toolkit
 
 **Ciclo:** 18/01/2027 a 31/01/2027 (2 semanas) · **Distribuição:** `nexus-cnpj`
