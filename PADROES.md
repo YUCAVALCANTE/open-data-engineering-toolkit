@@ -33,6 +33,11 @@ ferramenta existente no mesmo ambiente; não atribuir vantagem sem evidência.
 
 ## Publicação
 
+Nome de distribuição próprio e descritivo, sem prefixo de coleção: o nome do projeto seguido
+do que ele faz (`deltadiff`, `nexus-cnpj`, `aegis-quality`). Conferir no PyPI se o nome está
+livre antes do primeiro release: o PyPI não permite renomear um pacote depois. O Alfa
+(`ode-alfa`) é anterior a esta regra e mantém o nome já publicado.
+
 1. CI verde em `main`: lint, tipos, testes na matriz, build, `twine check` e instalação do wheel
    num ambiente vazio.
 2. `__version__` e `CHANGELOG.md` atualizados.

@@ -37,7 +37,7 @@ Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros n
 
 ### 02 · ParquetGuard — Parquet Schema & Integrity Analyzer
 
-**Ciclo:** 04/01/2027 a 10/01/2027 (1 semana) · **Distribuição:** `ode-parquetguard`
+**Ciclo:** 04/01/2027 a 10/01/2027 (1 semana) · **Distribuição:** `parquetguard`
 
 Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline.
 
@@ -45,7 +45,7 @@ Detecta incompatibilidades de schema entre partições Parquet antes de quebrar 
 
 ### 03 · Delta — Dataset Reconciliation & Version Comparison
 
-**Ciclo:** 11/01/2027 a 17/01/2027 (1 semana) · **Distribuição:** `ode-delta`
+**Ciclo:** 11/01/2027 a 17/01/2027 (1 semana) · **Distribuição:** `deltadiff`
 
 Compara duas versões de uma base por chave: inseridos, removidos e alterados.
 
@@ -53,7 +53,7 @@ Compara duas versões de uma base por chave: inseridos, removidos e alterados.
 
 ### 04 · Nexus — Brazilian Business Entity Resolution Toolkit
 
-**Ciclo:** 18/01/2027 a 31/01/2027 (2 semanas) · **Distribuição:** `ode-nexus`
+**Ciclo:** 18/01/2027 a 31/01/2027 (2 semanas) · **Distribuição:** `nexus-cnpj`
 
 Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência.
 
@@ -61,7 +61,7 @@ Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, co
 
 ### 05 · Taxon — Semantic Economic Activity Classification Toolkit
 
-**Ciclo:** 01/02/2027 a 14/02/2027 (2 semanas) · **Distribuição:** `ode-taxon`
+**Ciclo:** 01/02/2027 a 14/02/2027 (2 semanas) · **Distribuição:** `taxon-cnae`
 
 Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia.
 
@@ -69,7 +69,7 @@ Sugere subclasses CNAE a partir de descrições reais de atividade, com versão 
 
 ### 06 · Aegis — Data Quality & Pipeline Testing Toolkit
 
-**Ciclo:** 15/02/2027 a 21/02/2027 (1 semana) · **Distribuição:** `ode-aegis`
+**Ciclo:** 15/02/2027 a 21/02/2027 (1 semana) · **Distribuição:** `aegis-quality`
 
 Contratos de qualidade versionados que bloqueiam uma publicação inconsistente.
 
@@ -77,7 +77,7 @@ Contratos de qualidade versionados que bloqueiam uma publicação inconsistente.
 
 ### 07 · Chronos — Time Series Leakage & Validation Toolkit
 
-**Ciclo:** 22/02/2027 a 28/02/2027 (1 semana) · **Distribuição:** `ode-chronos`
+**Ciclo:** 22/02/2027 a 28/02/2027 (1 semana) · **Distribuição:** `chronos-guard`
 
 Audita vazamento temporal e gera validação walk-forward sem informação do futuro.
 
@@ -85,7 +85,7 @@ Audita vazamento temporal e gera validação walk-forward sem informação do fu
 
 ### 08 · Atlas — Brazilian Open Data Connector SDK
 
-**Ciclo:** 01/03/2027 a 07/03/2027 (1 semana) · **Distribuição:** `ode-atlas`
+**Ciclo:** 01/03/2027 a 07/03/2027 (1 semana) · **Distribuição:** `atlas-br`
 
 Interface Python uniforme para dados públicos brasileiros, com cache e proveniência.
 
@@ -93,7 +93,7 @@ Interface Python uniforme para dados públicos brasileiros, com cache e proveni�
 
 ### 09 · Mnemosyne — Context Engineering & Memory Evaluation Toolkit
 
-**Ciclo:** 08/03/2027 a 21/03/2027 (2 semanas) · **Distribuição:** `ode-mnemosyne`
+**Ciclo:** 08/03/2027 a 21/03/2027 (2 semanas) · **Distribuição:** `mnemosyne-eval`
 
 Mede quando recuperação e memória preservam a qualidade de LLMs com contexto longo.
 
@@ -101,7 +101,7 @@ Mede quando recuperação e memória preservam a qualidade de LLMs com contexto 
 
 ### 10 · VectorScope — Vector Search Benchmark & Geometry Analyzer
 
-**Ciclo:** 22/03/2027 a 04/04/2027 (2 semanas) · **Distribuição:** `ode-vectorscope`
+**Ciclo:** 22/03/2027 a 04/04/2027 (2 semanas) · **Distribuição:** `vectorscope-bench`
 
 Benchmark de índices vetoriais: recall, latência e memória em coleções reais.
 
