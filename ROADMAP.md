@@ -2,7 +2,7 @@
 
 Execução sequencial, um pacote por ciclo de **1 ou 2 semanas** (revisão de 06/12/2026: o Alfa,
 planejado para duas semanas, chegou à v0.3.0 em um dia). Pacotes com ML, benchmark ou dados
-externos (Nexus, Taxon, Mnemosyne, VectorScope) ficam com 2 semanas; os demais, com 1. Pausa de fim de ano de 21/12/2026 a 03/01/2027, que pode ser usada
+externos (CNPJMatch, Taxon, Mnemosyne, VectorScope) ficam com 2 semanas; os demais, com 1. Pausa de fim de ano de 21/12/2026 a 03/01/2027, que pode ser usada
 para ajustes do Alfa sem compromisso de nova release. Os ciclos correm em paralelo aos projetos de
 pesquisa maiores.
 
@@ -51,9 +51,9 @@ Compara duas versões de uma base por chave: inseridos, removidos e alterados.
 
 **MVP do ciclo:** Comparar dois Parquets ou CSVs, exigir chave única, classificar inseridos/removidos/alterados e exportar Parquet/JSON.
 
-### 04 · Nexus — Brazilian Business Entity Resolution Toolkit
+### 04 · [CNPJMatch](https://github.com/YUCAVALCANTE/cnpjmatch) — Brazilian Business Entity Resolution Toolkit
 
-**Ciclo:** 18/01/2027 a 31/01/2027 (2 semanas) · **Distribuição:** `nexus-cnpj`
+**Ciclo:** 18/01/2027 a 31/01/2027 (2 semanas) · **Distribuição:** `cnpjmatch`
 
 Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência.
 
