@@ -2,7 +2,7 @@
 
 Execução sequencial, um pacote por ciclo de **1 ou 2 semanas** (revisão de 06/12/2026: o Alfa,
 planejado para duas semanas, chegou à v0.3.0 em um dia). Pacotes com ML, benchmark ou dados
-externos (CNPJMatch, Taxon, Mnemosyne, VectorScope) ficam com 2 semanas; os demais, com 1. Pausa de fim de ano de 21/12/2026 a 03/01/2027, que pode ser usada
+externos (CNPJMatch, CNAEScout, ContextScore, VectorProof) ficam com 2 semanas; os demais, com 1. Pausa de fim de ano de 21/12/2026 a 03/01/2027, que pode ser usada
 para ajustes do Alfa sem compromisso de nova release. Os ciclos correm em paralelo aos projetos de
 pesquisa maiores.
 
@@ -59,49 +59,49 @@ Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, co
 
 **MVP do ciclo:** Parear dois arquivos de estabelecimentos: igualdade por CNPJ textual, blocking por município e nome, score textual e fila de revisão.
 
-### 05 · Taxon — Semantic Economic Activity Classification Toolkit
+### 05 · CNAEScout — Semantic Economic Activity Classification Toolkit
 
-**Ciclo:** 01/02/2027 a 14/02/2027 (2 semanas) · **Distribuição:** `taxon-cnae`
+**Ciclo:** 01/02/2027 a 14/02/2027 (2 semanas) · **Distribuição:** `cnaescout`
 
 Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia.
 
 **MVP do ciclo:** Importar catálogo oficial versionado de uma edição, buscar por TF-IDF e retornar top-k com código, descrição e referência.
 
-### 06 · Aegis — Data Quality & Pipeline Testing Toolkit
+### 06 · TablePact — Data Quality & Pipeline Testing Toolkit
 
-**Ciclo:** 15/02/2027 a 21/02/2027 (1 semana) · **Distribuição:** `aegis-quality`
+**Ciclo:** 15/02/2027 a 21/02/2027 (1 semana) · **Distribuição:** `tablepact`
 
 Contratos de qualidade versionados que bloqueiam uma publicação inconsistente.
 
 **MVP do ciclo:** Contrato YAML com colunas, nulidade, domínio, faixa e unicidade; ler CSV/Parquet; devolver JSON e erros por regra.
 
-### 07 · Chronos — Time Series Leakage & Validation Toolkit
+### 07 · LeakScout — Time Series Leakage & Validation Toolkit
 
-**Ciclo:** 22/02/2027 a 28/02/2027 (1 semana) · **Distribuição:** `chronos-guard`
+**Ciclo:** 22/02/2027 a 28/02/2027 (1 semana) · **Distribuição:** `leakscout`
 
 Audita vazamento temporal e gera validação walk-forward sem informação do futuro.
 
 **MVP do ciclo:** Auditar timestamps de disponibilidade versus cutoff; marcar ausências; gerar splits walk-forward com gap e relatório.
 
-### 08 · Atlas — Brazilian Open Data Connector SDK
+### 08 · BrasilData — Brazilian Open Data Connector SDK
 
-**Ciclo:** 01/03/2027 a 07/03/2027 (1 semana) · **Distribuição:** `atlas-br`
+**Ciclo:** 01/03/2027 a 07/03/2027 (1 semana) · **Distribuição:** `brasildata`
 
 Interface Python uniforme para dados públicos brasileiros, com cache e proveniência.
 
 **MVP do ciclo:** Um conector BCB SGS, cache local, metadados da consulta, controle de erros e exportação CSV.
 
-### 09 · Mnemosyne — Context Engineering & Memory Evaluation Toolkit
+### 09 · ContextScore — Context Engineering & Memory Evaluation Toolkit
 
-**Ciclo:** 08/03/2027 a 21/03/2027 (2 semanas) · **Distribuição:** `mnemosyne-eval`
+**Ciclo:** 08/03/2027 a 21/03/2027 (2 semanas) · **Distribuição:** `contextscore`
 
 Mede quando recuperação e memória preservam a qualidade de LLMs com contexto longo.
 
 **MVP do ciclo:** Harness para um modelo local via Ollama, corpus público versionado, comparação full-context vs recuperação lexical sob orçamento, métricas em JSON/CSV.
 
-### 10 · VectorScope — Vector Search Benchmark & Geometry Analyzer
+### 10 · VectorProof — Vector Search Benchmark & Geometry Analyzer
 
-**Ciclo:** 22/03/2027 a 04/04/2027 (2 semanas) · **Distribuição:** `vectorscope-bench`
+**Ciclo:** 22/03/2027 a 04/04/2027 (2 semanas) · **Distribuição:** `vectorproof`
 
 Benchmark de índices vetoriais: recall, latência e memória em coleções reais.
 
