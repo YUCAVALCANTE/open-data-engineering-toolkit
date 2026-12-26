@@ -17,7 +17,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 | # | Pacote | O que resolve | Distribuição | Ciclo da v0.1 | Status |
 |---|---|---|---|---|---|
 | 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.3.0 no PyPI** (05/12/2026) |
-| 02 | **ParqLens** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | [`parqlens`](https://github.com/YUCAVALCANTE/parqlens) | 04/01/2027 → 10/01/2027 | implementado, em validação |
+| 02 | **ParqLens** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | [`parqlens`](https://pypi.org/project/parqlens/) | 04/01/2027 → 10/01/2027 | publicado v0.1.0 |
 | 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) | 11/01/2027 → 17/01/2027 | **0.1.0a3 no PyPI** (09/12/2026) |
 | 04 | **[CNPJMatch](https://github.com/YUCAVALCANTE/cnpjmatch)** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | `cnpjmatch` | 18/01/2027 → 31/01/2027 | em validação |
 | 05 | **Taxon** · Semantic Economic Activity Classification Toolkit | Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia | `taxon-cnae` | 01/02/2027 → 14/02/2027 | especificado |
