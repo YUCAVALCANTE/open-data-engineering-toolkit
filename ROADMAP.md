@@ -35,9 +35,9 @@ Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros n
 
 **MVP do ciclo:** Cálculo e validação CPF/CNPJ, normalização, formatação, motivos de falha, CLI e wheel local.
 
-### 02 · ParquetGuard — Parquet Schema & Integrity Analyzer
+### 02 · ParqLens — Parquet Schema & Integrity Analyzer
 
-**Ciclo:** 04/01/2027 a 10/01/2027 (1 semana) · **Distribuição:** `parquetguard`
+**Ciclo:** 04/01/2027 a 10/01/2027 (1 semana) · **Distribuição:** [`parqlens`](https://github.com/YUCAVALCANTE/parqlens)
 
 Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline.
 
