@@ -7,8 +7,8 @@ fazem sentido e publicação no PyPI. A contribuição não está em recriar fer
 existem, e sim em reduzir a fricção de um problema concreto e mostrar, com testes comparáveis,
 em que condições a solução é útil. Uma interface simples deve ocultar complexidade, não erros.
 
-> **Status:** em execução. Já estão no PyPI: Alfa, ParqLens, Delta (em alpha), CNPJMatch e
-> CNAEScout. O TablePact está em validação, e os outros quatro pacotes são especificações.
+> **Status:** em execução. Já estão no PyPI: Alfa, ParqLens, Delta (em alpha), CNPJMatch,
+> CNAEScout e TablePact. Os outros quatro pacotes são especificações.
 
 ## Os pacotes
 
@@ -19,7 +19,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 | 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) | 11/01/2027 → 17/01/2027 | **0.1.0a3 no PyPI** (09/12/2026) |
 | 04 | **[CNPJMatch](https://github.com/YUCAVALCANTE/cnpjmatch)** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | [`cnpjmatch`](https://pypi.org/project/cnpjmatch/) | 18/01/2027 → 31/01/2027 | **0.1.0 no PyPI** (26/12/2026) |
 | 05 | **[CNAEScout](https://github.com/YUCAVALCANTE/cnaescout)** · Semantic Economic Activity Classification Toolkit | Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia | [`cnaescout`](https://pypi.org/project/cnaescout/) | 01/02/2027 → 14/02/2027 | **0.1.0 no PyPI** (26/12/2026) |
-| 06 | **[TablePact](https://github.com/YUCAVALCANTE/tablepact)** · Data Quality & Pipeline Testing Toolkit | Contratos de qualidade versionados que bloqueiam uma publicação inconsistente | [`tablepact`](https://github.com/YUCAVALCANTE/tablepact) | 15/02/2027 → 21/02/2027 | em validação |
+| 06 | **[TablePact](https://github.com/YUCAVALCANTE/tablepact)** · Data Quality & Pipeline Testing Toolkit | Contratos de qualidade versionados que bloqueiam uma publicação inconsistente | [`tablepact`](https://pypi.org/project/tablepact/) | 15/02/2027 → 21/02/2027 | **0.1.0 no PyPI** (26/12/2026) |
 | 07 | **LeakScout** · Time Series Leakage & Validation Toolkit | Audita vazamento temporal e gera validação walk-forward sem informação do futuro | `leakscout` | 22/02/2027 → 28/02/2027 | especificado |
 | 08 | **BrasilData** · Brazilian Open Data Connector SDK | Interface Python uniforme para dados públicos brasileiros, com cache e proveniência | `brasildata` | 01/03/2027 → 07/03/2027 | especificado |
 | 09 | **ContextScore** · Context Engineering & Memory Evaluation Toolkit | Mede quando recuperação e memória preservam a qualidade de LLMs com contexto longo | `contextscore` | 08/03/2027 → 21/03/2027 | especificado |
