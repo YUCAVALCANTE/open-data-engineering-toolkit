@@ -17,7 +17,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 | # | Pacote | O que resolve | Distribuição | Ciclo da v0.1 | Status |
 |---|---|---|---|---|---|
 | 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.3.0 no PyPI** (05/12/2026) |
-| 02 | **ParquetGuard** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | `parquetguard` | 04/01/2027 → 10/01/2027 | especificado |
+| 02 | **ParqLens** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | [`parqlens`](https://github.com/YUCAVALCANTE/parqlens) | 04/01/2027 → 10/01/2027 | implementado, em validação |
 | 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) | 11/01/2027 → 17/01/2027 | **0.1.0a3 no PyPI** (09/12/2026) |
 | 04 | **Nexus** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | `nexus-cnpj` | 18/01/2027 → 31/01/2027 | especificado |
 | 05 | **Taxon** · Semantic Economic Activity Classification Toolkit | Sugere subclasses CNAE a partir de descrições reais de atividade, com versão da taxonomia | `taxon-cnae` | 01/02/2027 → 14/02/2027 | especificado |
@@ -27,7 +27,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 | 09 | **Mnemosyne** · Context Engineering & Memory Evaluation Toolkit | Mede quando recuperação e memória preservam a qualidade de LLMs com contexto longo | `mnemosyne-eval` | 08/03/2027 → 21/03/2027 | especificado |
 | 10 | **VectorScope** · Vector Search Benchmark & Geometry Analyzer | Benchmark de índices vetoriais: recall, latência e memória em coleções reais | `vectorscope-bench` | 22/03/2027 → 04/04/2027 | especificado |
 
-Cada pacote tem um ciclo de **1 semana** (ParquetGuard, Delta, Aegis, Chronos, Atlas) ou **2 semanas**
+Cada pacote tem um ciclo de **1 semana** (ParqLens, Delta, Aegis, Chronos, Atlas) ou **2 semanas**
 (Nexus, Taxon, Mnemosyne, VectorScope, que dependem de ML, benchmark ou dados externos) até a v0.1,
 com pausa de 21/12/2026 a 03/01/2027. O Alfa saiu antes do prazo: v0.3.0 no PyPI em 05/12/2026.
 Calendário revisado em 06/12/2026; a coleção termina em 04/04/2027.
@@ -59,7 +59,7 @@ do mantenedor. O padrão completo está em [PADROES.md](PADROES.md).
 Os projetos de pesquisa [Daedalus](https://github.com/YUCAVALCANTE/project-daedalus), [Veritas](https://github.com/YUCAVALCANTE/project-veritas),
 [Horizon](https://github.com/YUCAVALCANTE/project-horizon), [Argus](https://github.com/YUCAVALCANTE/project-argus) e [Gaia](https://github.com/YUCAVALCANTE/project-gaia) ficam
 fora desta coleção, mas podem usar seus pacotes: Nexus e Taxon tocam nos problemas do Argus,
-Chronos na disciplina temporal do Gaia e do Daedalus, Aegis, ParquetGuard e Delta nas camadas de
+Chronos na disciplina temporal do Gaia e do Daedalus, Aegis, ParqLens e Delta nas camadas de
 dados de todos eles.
 
 ## Documentos
