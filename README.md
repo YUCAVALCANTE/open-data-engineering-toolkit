@@ -14,7 +14,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 
 | # | Pacote | O que resolve | Distribuição | Ciclo da v0.1 | Status |
 |---|---|---|---|---|---|
-| 01 | **Alfa** · Brazilian CPF & CNPJ Integrity Toolkit | Validação offline de CPF e CNPJ, inclusive o alfanumérico, sem perder zeros nem letras | [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) | 07/12/2026 → 20/12/2026 | **0.3.0 no PyPI** (05/12/2026) |
+| 01 | **[Alfa](https://github.com/YUCAVALCANTE/ode-alfa)** · Brazilian CPF & CNPJ Integrity Toolkit | Valida CPF e CNPJ, inclusive o alfanumérico, e mostra antes e depois da migração quais limpezas apagam letras ou fundem empresas | [`ode-alfa`](https://pypi.org/project/ode-alfa/) | 07/12/2026 → 20/12/2026 | **0.4.0 no PyPI** (30/12/2026) |
 | 02 | **ParqLens** · Parquet Schema & Integrity Analyzer | Detecta incompatibilidades de schema entre partições Parquet antes de quebrar o pipeline | [`parqlens`](https://pypi.org/project/parqlens/) | 04/01/2027 → 10/01/2027 | publicado v0.1.0 |
 | 03 | **Delta** · Dataset Reconciliation & Version Comparison | Compara duas versões de uma base por chave: inseridos, removidos e alterados | [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) | 11/01/2027 → 17/01/2027 | **0.1.0a3 no PyPI** (09/12/2026) |
 | 04 | **[CNPJMatch](https://github.com/YUCAVALCANTE/cnpjmatch)** · Brazilian Business Entity Resolution Toolkit | Vincula estabelecimentos entre cadastros quando o CNPJ falta ou não confere, com evidência | [`cnpjmatch`](https://pypi.org/project/cnpjmatch/) | 18/01/2027 → 31/01/2027 | **0.1.0 no PyPI** (26/12/2026) |
@@ -27,7 +27,7 @@ em que condições a solução é útil. Uma interface simples deve ocultar comp
 
 Cada pacote tem um ciclo de **1 semana** (ParqLens, Delta, TablePact, LeakScout, BrasilData) ou **2 semanas**
 (CNPJMatch, CNAEScout, ContextScore, VectorProof, que dependem de ML, benchmark ou dados externos) até a v0.1,
-com pausa de 21/12/2026 a 03/01/2027. O Alfa saiu antes do prazo: v0.3.0 no PyPI em 05/12/2026.
+com pausa de 21/12/2026 a 03/01/2027. O Alfa saiu antes do prazo: v0.3.0 no PyPI em 05/12/2026 e v0.4.0 em 30/12/2026.
 Calendário revisado em 06/12/2026; a coleção termina em 04/04/2027.
 As datas são metas, não compromissos: se um gate falha, a publicação é adiada ou o escopo é
 reduzido, nunca a qualidade. Detalhes em [ROADMAP.md](ROADMAP.md).
